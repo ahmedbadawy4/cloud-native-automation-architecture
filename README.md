@@ -302,3 +302,7 @@ make lint
 - Define least-privilege RBAC for users and automation.
 - Add centralized logging and alerts for sync failures.
 - Add alerting rules for Prometheus/Grafana.
+
+## License
+
+Copyright 2026 Ahmed Badawy. Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only). You may use, change and share it under those terms, and if you run a changed version as a network service you must offer its source to the users of that service. See [LICENSE](LICENSE).
